@@ -8,8 +8,9 @@ export function useUpdateTask() {
 
   return useMutation({
     mutationFn: ({ id, dto }: { id: string; dto: UpdateTaskDto }) => updateTasks(id, dto),
-    onSuccess: () => {
+    onSuccess: (_data, { id }) => {
       void queryClient.invalidateQueries({ queryKey: queryKeys.tasks.all });
+      void queryClient.invalidateQueries({ queryKey: queryKeys.tasks.detail(id) });
     },
   });
 }
