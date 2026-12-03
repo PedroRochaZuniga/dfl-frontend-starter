@@ -1,5 +1,5 @@
 import {Task} from "@/types/Task";
-import TaskCard from "./TaskCard";
+import TaskCard from "../TaskCard/TaskCard";
 import { TaskStatus } from "@/enums/TaskStatus";
 
 

@@ -1,6 +1,6 @@
 import { useState } from "react";
-import TaskForm from "@/components/task/TaskForm/TaskForm";
-import TaskList from "@/components/task/TaskList";
+import TaskForm from "@/components/TaskForm/TaskForm";
+import TaskList from "@/components/TaskList/TaskList";
 import { Button } from "@/components/ui/Button";
 import { ArrowLeftIcon } from "lucide-react";
 import { Link } from "react-router-dom";
